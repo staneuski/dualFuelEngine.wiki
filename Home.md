@@ -1,0 +1,1 @@
+Welcome to the dualFuelEngine wiki! dualFuelEngine is OpenFOAM addition to create a solver based on phenomenological compression model for dual-fuel ship engines.
