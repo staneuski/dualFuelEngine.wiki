@@ -5,11 +5,11 @@
 # Wiki structure
 ```gitignore
 dualFuelEngine-wiki
-├── doc               # .pdf files & other documents
+├── doc            # .pdf files & other documents
+│   ├── posters
 │   └── references
-└── src               # .png, .gif, .pptx and .dwg files
+└── src            # .png, .gif, .pptx and .dwg files which used at the READMEs, releases or issues
     ├── Diesel-RK
     ├── FlowVision
     └── OpenFOAM
 ```
-
